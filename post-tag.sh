@@ -1,6 +1,6 @@
 #!/bin/bash -e
 
-VER=2.1.2
+VER=2.1.4
 
 rm -rf target || true
 mkdir -p target
